@@ -1,0 +1,134 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav{
+    padding: 10px;
+    background-color: rgb(214, 214, 214);
+}
+.nav-con{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    align-items: center;
+}
+.menu{
+    display: flex;
+}
+.menu li{
+    list-style: none;
+    margin: 10px;
+}
+.menu li a{
+    text-decoration: none;
+    color: #000000;
+    font-weight: bolder;
+}
+.menu li a:hover{
+    color: red;
+}
+.logo a{
+    text-decoration: none;
+    color: #000000;
+}
+.Blog{
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('foob/F1.jfif');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.Blog-con{
+    text-align: center;
+}
+.Blog-con h1{
+    color: white;
+    font-weight: bold;
+    font-size: 4rem;
+}
+.Blog-con h2{
+    font-size: 2rem;
+    color: white;
+    font-weight: bold;
+}
+.Blog-con button{
+    background-color: red;
+    color: white;
+    font-weight: bolder;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+main{
+    margin-top: 30px;
+}
+.main-con{
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+.food-con{
+    /* border: 1px solid red; */
+}
+.food-con img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid grey;
+}
+.gallery-con{
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+.box img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid grey;
+    margin-top: 20px;
+}
+.benner{
+    width: 90%;
+    display: flex;
+    margin: 30px auto;
+    justify-content: center;
+}
+.gallery-con2{
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.box2 img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+.box3 img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+footer{
+    text-align: left;
+    background-color: gray;
+    color: black;
+    padding: 20px;
+}
